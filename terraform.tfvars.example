@@ -1,0 +1,9 @@
+# AWS Configuration
+aws_region = "ap-southeast-7"
+
+# Project Configuration
+project_name = "maintenance"
+environment  = "production"
+
+# Maintenance Message
+maintenance_message = "We'll be back soon! Our site is currently undergoing scheduled maintenance."
